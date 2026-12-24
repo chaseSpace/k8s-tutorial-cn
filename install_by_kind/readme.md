@@ -195,7 +195,7 @@ $ curl http://localhost/
 
 笔者在查看kind官方文档的时候，发现kind缺少一个可能比较关键的功能，那就是在kind配置文件限制节点容器的CPU/Memory额度。遗憾的是，
 笔者看到了kind仓库中的这个[ISSUE #1422](https://github.com/kubernetes-sigs/kind/issues/1422)
-，也就是说kind截止目前（2024-1-2）也没有支持这个功能。
+，也就是说kind截至目前（2024-1-2）也没有支持这个功能。
 
 ---
 
